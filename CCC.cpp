@@ -81,7 +81,7 @@ using namespace std;
 int main(){
  string value;
  cout<<"Enter the string you want to encrypt: ";
- cin>>value;
+ getline(cin,value);
  int length = value.length();
  Encryption(value,length);
  cout<<"Encrypted text :"<<value;
